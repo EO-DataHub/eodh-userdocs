@@ -85,6 +85,7 @@ If the box is checked, you are confirming you want to order the full scene, uncl
 ![](../../assets/com_purch4.png)
 
 !!! note
+
     Different data providers have different rules when ordering by a clipped area of interest. Airbus optical collections (SPOT; Pléiades; Pléiades Neo) require a minimum order size of 25km<sup>2</sup>. Ordering an area on EODH smaller than the minimum order size instead delivers a 25km<sup>2</sup> product centred on the clipped area. PlanetScope scenes are charged an amount of credits per km<sup>2</sup>. Open Cosmos orders cannot be clipped to an area of interest, and must be purchased as a full scene. Requester-pays downloads, such as Landsat, are charged per GB at the rate for this workspace's pricing category. 
 
 ### Placing an order
