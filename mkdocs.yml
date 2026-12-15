@@ -34,6 +34,7 @@ nav:
   - Getting Started:
     - Access levels: Getting-Started/access-levels.md
     - Creating a user account: Getting-Started/user-accounts.md
+    - Signing in with a passkey: Getting-Started/passkeys.md
     - Getting a billing account: Getting-Started/billing-accounts.md
     - Workspaces:
       - Creating a workspace: Getting-Started/workspaces/create-workspace.md
