@@ -5132,10 +5132,18 @@
 <p><img alt="" src="../../../assets/com_purch4.png" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Open Cosmos orders cannot be clipped to an area of interest (AOI). Full scenes must be purchased from this provider.</p>
+<p>Different data providers have different rules when ordering by a clipped area of interest. 
+- <strong>Airbus optical collections</strong> (SPOT; Pléiades; Pléiades Neo) require a minimum order size of 25km<sup>2</sup>. Ordering an area on EODH smaller than the minimum order size instead delivers a 25km<sup>2</sup> product centred on the clipped area.
+- <strong>PlanetScope</strong> scenes are charged an amount of credits per km<sup>2</sup>. 
+- <strong>Open Cosmos</strong> orders cannot be clipped to an area of interest, and must be purchased as a full scene. 
+- <strong>Landsat</strong> orders are requester-pays, and are charged per GB at the rate for the workspace's pricing category. </p>
 </div>
 <h3 id="placing-an-order">Placing an order</h3>
 <p>Once you are happy that all of the above fields are populated as per your purchase request, ensuring there are no errors in the inputs, proceed to make the purchase by selecting the blue Place Order button. Before you carry out the purchase, review all of the fields displayed and check you are happy with all elements of the order, including the metadata, acquisition date, and image ID, as a purchase cannot be reversed once it has been made. If you have any queries before carrying out the order, don’t hesitate to get in contact with <a href="mailto:enquiries@eodatahub.org.uk">enquiries@eodatahub.org.uk</a> where the team will be happy to assist you.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Planetscope imagery can take several hours from acquisition before they can be ordered. Orders placed within several hours of the acquisition time may fail, and no credits will be charged to your account.</p>
+</div>
 <h2 id="ordering-data-programmatically">Ordering data programmatically</h2>
 <p>An <a href="../../../training-materials/examples/commercial/">example Commercial Data Ordering Notebook</a> is available to guide you through the process of placing an order programmatically. This is the best method to place a bulk order of multiple images in one go. More guidance can be found within the notebook itself, which you can run by starting a Jupyter notebook server instance on the Hub, and uploading the .ipynb file.</p>
 
