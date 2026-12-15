@@ -86,11 +86,19 @@ If the box is checked, you are confirming you want to order the full scene, uncl
 
 !!! note
 
-    Open Cosmos orders cannot be clipped to an area of interest (AOI). Full scenes must be purchased from this provider.
+    Different data providers have different rules when ordering by a clipped area of interest. 
+    - **Airbus optical collections** (SPOT; Pléiades; Pléiades Neo) require a minimum order size of 25km<sup>2</sup>. Ordering an area on EODH smaller than the minimum order size instead delivers a 25km<sup>2</sup> product centred on the clipped area.
+    - **PlanetScope** scenes are charged an amount of credits per km<sup>2</sup>. 
+    - **Open Cosmos** orders cannot be clipped to an area of interest, and must be purchased as a full scene. 
+    - **Landsat** orders are requester-pays, and are charged per GB at the rate for the workspace's pricing category. 
 
 ### Placing an order
 
 Once you are happy that all of the above fields are populated as per your purchase request, ensuring there are no errors in the inputs, proceed to make the purchase by selecting the blue Place Order button. Before you carry out the purchase, review all of the fields displayed and check you are happy with all elements of the order, including the metadata, acquisition date, and image ID, as a purchase cannot be reversed once it has been made. If you have any queries before carrying out the order, don’t hesitate to get in contact with [enquiries@eodatahub.org.uk](mailto:enquiries@eodatahub.org.uk) where the team will be happy to assist you.
+
+!!! note
+
+    Planetscope imagery can take several hours from acquisition before they can be ordered. Orders placed within several hours of the acquisition time may fail, and no credits will be charged to your account.
 
 ## Ordering data programmatically
 
