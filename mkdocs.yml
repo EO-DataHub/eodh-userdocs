@@ -151,6 +151,7 @@ nav:
     - EOCIS land surface temperature data: training-materials/examples/mapping-lst-uk.ipynb
     - EOCIS high-resolution land surface temperature data: training-materials/examples/landsat_lst.ipynb
     - Handling timeseries data: training-materials/examples/timeseries.ipynb
+    - Handling timeseries data using R: training-materials/examples/timeseries_using_R.ipynb
     - Finding windfarms: training-materials/examples/finding_windfarms.ipynb
     - EOAP SAR Coherence: training-materials/workflows/4_SAR_coherence.ipynb
     - EOAP Temporal Mosaics: training-materials/workflows/5_temp_mos.ipynb
